@@ -3,16 +3,15 @@
 [![Host checks](https://github.com/loktoto/Turing-unlock-windows/actions/workflows/host.yml/badge.svg)](https://github.com/loktoto/Turing-unlock-windows/actions/workflows/host.yml)
 [![License: GPL-2.0-only](https://img.shields.io/badge/license-GPL--2.0--only-blue)](LICENSE)
 
-**NVIDIA Turing GPU unlock research for Windows (TU102 / RTX 2080 Ti 22GB):** an experimental, community-maintained port and portable C host-validation toolkit hosted by **loktoto**.
-The long-term goal is RTX 2080 Ti 22GB → UEFI pre-boot unlock → stock NVIDIA
-Windows driver → CUDA → measurable Strata inference improvements.
+**Host-side research for NVIDIA TU102 / RTX 2080 Ti.**
 
-**Current release scope: a Windows-testable host C library and synthetic tests.**
-There is no bootable EFI unlocker, verified Windows GPU unlock, or measured
-Strata speedup in this repository. No GPU is required to run the current tests.
+[Validation evidence](docs/G1_TEST_REPORT.md) · [Milestone readiness](docs/MILESTONE_READINESS.md) · [Provenance and licensing](docs/LICENSE_NOTES.md)
 
-繁體中文：本專案正建立 TU102 Windows 移植基礎，目前只可測試 Host 程式，
-未能用來開機解鎖顯示卡。Windows 編譯結果須以實際測試／CI 為準。
+> **Host validation only.** This repository provides a portable C library and synthetic tests. It does not provide a bootable EFI unlocker, a verified Windows GPU unlock, or a measured Strata speedup. No GPU is required for its host tests.
+
+The recorded [Windows and Linux host CI](https://github.com/loktoto/Turing-unlock-windows/actions/runs/40637956001) passed at `d052ec2`. That run validates host code at the tested commit, not the GPU, UEFI path, or target hardware.
+
+**繁體中文：** 呢個係 TU102 嘅主機端驗證專案。Windows 同 Linux 有主機測試紀錄，但未有可開機嘅解鎖工具、實機解鎖結果，亦未證實推理加速。
 
 ## Start on Windows
 
