@@ -46,6 +46,10 @@ Local Linux GCC and Clang sanitizer runs passed all five test suites; see the
 [recorded evidence](docs/G1_TEST_REPORT.md). A workflow badge describes CI, not
 hardware support. Windows execution is not claimed by the local evidence.
 
+## Read the host results without inferring hardware support
+
+Start with the [G1 evidence report](docs/G1_TEST_REPORT.md) and match its source commit to the job you are reviewing. The historical Windows job and the later local Linux tests cover different snapshots. Compare the reported platform, compiler and test suites before combining results. A source-kit manifest checks the files in that kit; it neither identifies the publisher nor verifies a physical GPU result. Mark target hardware and end-to-end firmware readiness **not verified** unless separately qualified.
+
 ## What is included
 
 | Directory | Purpose |
